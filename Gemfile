@@ -1,6 +1,6 @@
 source 'https://rubygems.org'
 
-gem 'rails', '3.2.13'
+gem 'rails', '8.1.2'
 
 gem "therubyracer"
 gem "less-rails" #Sprockets (what Rails 3.1 uses for its asset pipeline) supports LESS
@@ -9,8 +9,8 @@ gem 'bootstrap-addons-rails'
 gem "less-rails"
 # gem para permissoes
 
-gem 'sass-rails',   '~> 3.2.3'
-gem 'coffee-rails', '~> 3.2.1'
+gem 'sass-rails',   '~> 6.0.0'
+gem 'coffee-rails', '~> 5.0.0'
 #gem "rails3-generators"
 
 # Bundle edge Rails instead:
@@ -63,7 +63,7 @@ gem 'simple_form'
 gem 'authlogic'
 gem 'cancan'
 gem "paperclip", "~> 3.0"
-gem "nokogiri", "~> 1.6.0"
+gem "nokogiri", "~> 1.19.2"
 gem 'aws-s3'
 gem 'aws-sdk'
 
