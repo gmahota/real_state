@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { Sidebar } from "@/components/sidebar";
 
 export const metadata: Metadata = {
-  title: "RealState — Property Management",
-  description: "Modern real estate property management dashboard",
+  title: "RealState — Find Your Perfect Property",
+  description:
+    "Discover premium properties for sale and rent. RealState connects buyers, renters and property owners with the best real estate opportunities.",
 };
 
 export default function RootLayout({
@@ -14,12 +14,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="dark">
-      <body className="flex h-screen overflow-hidden bg-zinc-950 text-zinc-100">
-        <Sidebar />
-        <main className="flex-1 overflow-y-auto">
-          {children}
-        </main>
-      </body>
+      <body className="bg-zinc-950 text-zinc-100">{children}</body>
     </html>
   );
 }
