@@ -1,7 +1,0 @@
---- 
-open_files: 
-  - app/views/imovels/_pesquisa.html.erb
-  - Gemfile
-  - app/controllers/imovels_controller.rb
-  - app/views/imovels/index.html.erb
-  - app/models/imovel.rb

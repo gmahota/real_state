@@ -1,9 +1,0 @@
-# Read about fixtures at http://api.rubyonrails.org/classes/ActiveRecord/Fixtures.html
-
-one:
-  sigla: MyString
-  descricao: MyString
-
-two:
-  sigla: MyString
-  descricao: MyString

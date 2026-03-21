@@ -13,3 +13,20 @@
 # Ignore all logfiles and tempfiles.
 /log/*.log
 /tmp
+
+# Next.js
+/.next/
+/out/
+
+# Node modules
+/node_modules/
+
+# Build artifacts
+/build/
+
+# Env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
