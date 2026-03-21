@@ -26,6 +26,161 @@ export interface Order {
   area?: number;
 }
 
+export interface FeaturedProperty {
+  id: string;
+  title: string;
+  location: string;
+  price: number;
+  priceLabel: string;
+  type: "sale" | "rent";
+  propertyType: "apartment" | "house" | "villa" | "commercial";
+  bedrooms: number;
+  bathrooms: number;
+  area: number;
+  badge?: string;
+  imageColor: string;
+}
+
+export interface Testimonial {
+  id: string;
+  name: string;
+  role: string;
+  avatar: string;
+  rating: number;
+  quote: string;
+}
+
+export const featuredProperties: FeaturedProperty[] = [
+  {
+    id: "fp1",
+    title: "Modern Penthouse – Talatona",
+    location: "Talatona, Luanda",
+    price: 450000,
+    priceLabel: "$450,000",
+    type: "sale",
+    propertyType: "apartment",
+    bedrooms: 4,
+    bathrooms: 3,
+    area: 280,
+    badge: "Featured",
+    imageColor: "from-blue-900 to-zinc-900",
+  },
+  {
+    id: "fp2",
+    title: "Luxury Villa – Condomínio Atlântico",
+    location: "Luanda Sul, Luanda",
+    price: 890000,
+    priceLabel: "$890,000",
+    type: "sale",
+    propertyType: "villa",
+    bedrooms: 5,
+    bathrooms: 4,
+    area: 480,
+    badge: "New",
+    imageColor: "from-violet-900 to-zinc-900",
+  },
+  {
+    id: "fp3",
+    title: "Executive Apartment – Miramar",
+    location: "Miramar, Luanda",
+    price: 3200,
+    priceLabel: "$3,200/mo",
+    type: "rent",
+    propertyType: "apartment",
+    bedrooms: 3,
+    bathrooms: 2,
+    area: 150,
+    badge: "Hot",
+    imageColor: "from-emerald-900 to-zinc-900",
+  },
+  {
+    id: "fp4",
+    title: "Family House – Alvalade",
+    location: "Alvalade, Luanda",
+    price: 320000,
+    priceLabel: "$320,000",
+    type: "sale",
+    propertyType: "house",
+    bedrooms: 4,
+    bathrooms: 3,
+    area: 220,
+    imageColor: "from-amber-900 to-zinc-900",
+  },
+  {
+    id: "fp5",
+    title: "Studio Suite – Ingombotas",
+    location: "Ingombotas, Luanda",
+    price: 1100,
+    priceLabel: "$1,100/mo",
+    type: "rent",
+    propertyType: "apartment",
+    bedrooms: 1,
+    bathrooms: 1,
+    area: 55,
+    imageColor: "from-rose-900 to-zinc-900",
+  },
+  {
+    id: "fp6",
+    title: "Seafront Apartment – Ilha de Luanda",
+    location: "Ilha de Luanda",
+    price: 580000,
+    priceLabel: "$580,000",
+    type: "sale",
+    propertyType: "apartment",
+    bedrooms: 3,
+    bathrooms: 2,
+    area: 195,
+    badge: "Sea View",
+    imageColor: "from-cyan-900 to-zinc-900",
+  },
+];
+
+export const testimonials: Testimonial[] = [
+  {
+    id: "t1",
+    name: "Maria Silva",
+    role: "Property Buyer",
+    avatar: "M",
+    rating: 5,
+    quote:
+      "RealState made finding our dream home effortless. The team guided us through every step and we closed in record time. Couldn't be happier!",
+  },
+  {
+    id: "t2",
+    name: "João Santos",
+    role: "Property Investor",
+    avatar: "J",
+    rating: 5,
+    quote:
+      "I've bought three investment properties through RealState. The market insights and professional service are unmatched in Luanda.",
+  },
+  {
+    id: "t3",
+    name: "Ana Ferreira",
+    role: "Tenant",
+    avatar: "A",
+    rating: 5,
+    quote:
+      "Found a beautiful apartment in Miramar within a week. The rental process was transparent and the support team was always available.",
+  },
+  {
+    id: "t4",
+    name: "Carlos Mendes",
+    role: "Property Owner",
+    avatar: "C",
+    rating: 5,
+    quote:
+      "Listed my property and had qualified buyers within days. RealState's reach and marketing are simply outstanding.",
+  },
+];
+
+export const customerStats = {
+  propertiesListed: 240,
+  happyClients: 1800,
+  citiesCovered: 12,
+  averageDaysToSell: 18,
+};
+
 export const customers: Customer[] = [
   {
     id: "c1",
